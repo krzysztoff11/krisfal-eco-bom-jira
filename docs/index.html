@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ECO &amp; BOM Revision Control for Jira — KrisFal Tools</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230052CC'/%3E%3Cpath d='M18 22h28v6H18zm0 11h20v6H18zm0 11h14v6H18z' fill='%23FFFFFF'/%3E%3Ccircle cx='46' cy='44' r='9' fill='%2336B37E'/%3E%3Cpath d='M42.5 44l2.5 2.5 4.5-5' stroke='%23FFFFFF' stroke-width='2.6' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <style>
+    :root { --bg: #0f172a; --card: #1e293b; --text: #f1f5f9; --muted: #94a3b8; --accent: #38bdf8; --ok: #22c55e; --border: #334155; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    .wrap { max-width: 880px; margin: 0 auto; padding: 40px 20px 80px; }
+    .badge { display: inline-block; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; background: rgba(34,197,94,0.16); color: var(--ok); border: 1px solid rgba(34,197,94,0.35); margin-right: 8px; }
+    h1 { font-size: 32px; margin: 14px 0 8px; }
+    h2 { font-size: 20px; margin: 28px 0 10px; color: var(--accent); border-bottom: 1px solid var(--border); padding-bottom: 6px; }
+    p, li { color: #cbd5e1; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 24px; margin-top: 20px; }
+    nav { display: flex; gap: 16px; flex-wrap: wrap; margin: 20px 0; }
+    nav a { color: var(--accent); text-decoration: none; font-weight: 600; font-size: 14px; }
+    nav a:hover { text-decoration: underline; }
+    footer { margin-top: 48px; font-size: 13px; color: var(--muted); border-top: 1px solid var(--border); padding-top: 16px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div>
+      <span class="badge">Runs on Atlassian Forge</span>
+      <span class="badge">Zero External Data Egress</span>
+      <span class="badge">Zero-PII Architecture</span>
+    </div>
+    <h1>ECO &amp; BOM Revision Control for Jira</h1>
+    <p>Lightweight hardware, IoT, electronics, and manufacturing Engineering Change Order (ECR &rarr; ECO &rarr; ECN) &amp; Bill of Materials revision control — natively inside Jira Cloud. Published by <strong>KrisFal Tools (KRIS FAL LTD)</strong>.</p>
+
+    <nav>
+      <a href="#overview">Overview</a>
+      <a href="#security">Security &amp; Data Residency</a>
+      <a href="#privacy">Privacy Policy</a>
+      <a href="#eula">EULA / Terms</a>
+      <a href="#support">Support</a>
+    </nav>
+
+    <div class="card" id="overview">
+      <h2>1. Product Overview</h2>
+      <ul>
+        <li><strong>Structured ECR &rarr; ECO &rarr; ECN Lifecycle:</strong> Change Class I/II classification, affected assembly/SKU, stock disposition, and engineering justification.</li>
+        <li><strong>BOM Revision Editor &amp; CSV Bulk Import:</strong> Import directly from KiCad, Altium, SolidWorks, or Excel CSV.</li>
+        <li><strong>Deterministic BOM Diff &amp; Cost Delta:</strong> Instant added/removed/modified part comparison, unit/total cost delta, and Obsolete/NRND lifecycle risk flags.</li>
+        <li><strong>Multi-Discipline Sign-Off Matrix:</strong> Configurable EE, ME, Firmware, QA, Manufacturing, and Supply Chain gates.</li>
+        <li><strong>Tamper-Evident SHA-256 ECN Lock:</strong> Cryptographic lock preventing post-approval edits, plus revision cloning (Rev A &rarr; Rev B) and project-wide Part Where-Used Lookup.</li>
+      </ul>
+    </div>
+
+    <div class="card" id="security">
+      <h2>2. Security &amp; Data Residency (Zero Egress)</h2>
+      <p><strong>ECO &amp; BOM Revision Control for Jira</strong> is built 100% on <strong>Atlassian Forge</strong> using native UI Kit and Forge Key-Value Storage (KVS):</p>
+      <ul>
+        <li><strong>Zero External Servers:</strong> No customer BOM, SKU, cost, or Jira data ever leaves Atlassian Cloud infrastructure.</li>
+        <li><strong>No External Network Calls:</strong> The app manifest declares zero external egress domains.</li>
+        <li><strong>Least-Privilege Scopes:</strong> Uses only <code>storage:app</code> and <code>read:jira-work</code>.</li>
+        <li><strong>Data Residency:</strong> Inherits Atlassian Cloud data residency and tenant isolation automatically.</li>
+      </ul>
+    </div>
+
+    <div class="card" id="privacy">
+      <h2>3. Privacy Policy</h2>
+      <p><em>Effective Date: December 21, 2026</em></p>
+      <p><strong>KRIS FAL LTD</strong> (trading as <strong>KrisFal Tools</strong>, Company Registration Number 15432904, 119 Monkspring, Worsbrough, Barnsley, S70 4QY, United Kingdom) respects your privacy.</p>
+      <ul>
+        <li><strong>Data Stored:</strong> Only technical product/engineering metadata entered by users (ECO numbers, assembly SKUs, BOM part lines, revision notes, sign-off timestamps, and opaque Atlassian Account IDs for audit attribution) is stored strictly inside your Atlassian Cloud Forge tenant storage.</li>
+        <li><strong>No Personal Data Collection Outside Atlassian:</strong> KrisFal Tools does not collect, transmit, sell, or store personal data on external servers. No third-party analytics, trackers, or cookies are used inside the app.</li>
+        <li><strong>Data Deletion:</strong> Uninstalling the app from your Jira Cloud site removes access immediately; Atlassian automatically purges Forge app storage according to Atlassian Cloud retention policies.</li>
+        <li><strong>GDPR / UK GDPR Contact:</strong> For any privacy inquiries, contact <a href="mailto:krzysztoff11.kf@gmail.com" style="color:#38bdf8;">krzysztoff11.kf@gmail.com</a>.</li>
+      </ul>
+    </div>
+
+    <div class="card" id="eula">
+      <h2>4. End User License Agreement (EULA)</h2>
+      <p>Use of <strong>ECO &amp; BOM Revision Control for Jira</strong> is governed by the standard <strong>Atlassian Marketplace Terms of Use</strong> and this EULA between your organization and <strong>KRIS FAL LTD</strong>:</p>
+      <ul>
+        <li><strong>License:</strong> Subject to an active Atlassian Marketplace subscription (or evaluation period), KRIS FAL LTD grants a non-exclusive, non-transferable license to use the app on your licensed Jira Cloud instance.</li>
+        <li><strong>Billing &amp; Refunds:</strong> Handled exclusively by Atlassian (Paid via Atlassian) under Atlassian Marketplace billing and refund policies.</li>
+        <li><strong>Warranty &amp; Liability:</strong> The software is provided "as is" for engineering workflow assistance. You remain responsible for verifying physical manufacturing, safety, and regulatory compliance of your products. Total liability shall not exceed the fees paid for the app in the preceding 12 months.</li>
+      </ul>
+    </div>
+
+    <div class="card" id="support">
+      <h2>5. Support &amp; Contact</h2>
+      <p>Need help, a feature request, or enterprise security documentation?</p>
+      <ul>
+        <li><strong>Email Support:</strong> <a href="mailto:krzysztoff11.kf@gmail.com" style="color:#38bdf8;">krzysztoff11.kf@gmail.com</a> (response within 1 business day, Mon&ndash;Fri UK time).</li>
+        <li><strong>Open-Source BOM Templates &amp; Issue Tracker:</strong> <a href="https://github.com/krzysztoff11/krisfal-eco-bom-jira" style="color:#38bdf8;">github.com/krzysztoff11/krisfal-eco-bom-jira</a></li>
+      </ul>
+    </div>
+
+    <footer>
+      &copy; 2026 KRIS FAL LTD (KrisFal Tools) &middot; CRN 15432904 &middot; United Kingdom
+    </footer>
+  </div>
+</body>
+</html>

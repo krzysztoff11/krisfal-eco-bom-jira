@@ -1,0 +1,7 @@
+MPN,Description,Manufacturer,Qty,Unit,RefDes,UnitCost,Lifecycle
+STM32F405RGT6,ARM Cortex-M4 MCU 168MHz 1MB Flash LQFP-64,STMicroelectronics,1,pcs,U1,6.45,Active
+TPS62825DMQR,2.4V-5.5V 2A High-Efficiency Buck Converter,Texas Instruments,2,pcs,"U2, U3",1.62,Active
+RC0603FR-0710KL,Resistor 10k Ohm 1% 0.1W 0603,YAGEO,14,pcs,R1-R14,0.015,Active
+CL10B104KB8NNNC,MLCC Capacitor 100nF 50V X7R 0603,Samsung Electro-Mechanics,18,pcs,C1-C18,0.02,Active
+ENC-ALU-120X80-B,CNC Anodized Aluminum Enclosure Rev B (IP67 Gasket),Apex Metalworks,1,pcs,MECH-1,15.90,Active
+TVS-SMBJ5.0CA,Bidirectional ESD/TVS Protection Diode 5V SMB,Littelfuse,2,pcs,"D1, D2",0.28,Active
